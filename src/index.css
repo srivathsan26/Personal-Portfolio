@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #080808;
+    --accent-yellow: #F5E900;
+    --surface-dark: #171717;
+    --text-primary: #FFFFFF;
+    --text-secondary: #B0B0B0;
+    --border-dark: #272727;
+  }
+
+  *, *::before, *::after {
+    font-family: 'Titan One', cursive, sans-serif !important;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #080808;
+    color: #FFFFFF;
+  }
+
+  body {
+    background-color: #080808;
+    color: #FFFFFF;
+    font-family: 'Titan One', cursive, sans-serif !important;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  button, input, textarea, select, a, span, p, h1, h2, h3, h4, h5, h6, label, div {
+    font-family: 'Titan One', cursive, sans-serif !important;
+  }
+}
+
+/* Yellow neon glow utility */
+.glow-yellow-sm {
+  box-shadow: 0 0 15px rgba(245, 233, 0, 0.25);
+}
+
+.glow-yellow-md {
+  box-shadow: 0 0 30px rgba(245, 233, 0, 0.35);
+}
+
+.glow-yellow-lg {
+  box-shadow: 0 0 50px rgba(245, 233, 0, 0.45);
+}
+
+.text-glow-yellow {
+  text-shadow: 0 0 20px rgba(245, 233, 0, 0.5);
+}
+
+/* Floating organic animation */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-16px) rotate(2deg);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(18px) rotate(-3deg);
+  }
+}
+
+@keyframes pulseYellowGlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.06);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 8s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 11s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseYellowGlow 6s ease-in-out infinite;
+}
+
+/* Custom dark and electric yellow scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 9999px;
+  border: 2px solid #080808;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F5E900;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

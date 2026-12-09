@@ -1,0 +1,763 @@
+# MASTER BUILD PROMPT — SRIVATHSAN'S PERSONAL PORTFOLIO
+
+## 1. Your role and mission
+
+Act as a senior frontend engineer, creative developer, UI/UX designer, motion designer, accessibility specialist, and QA engineer.
+
+Build a complete, professionally polished, fully functional, responsive personal portfolio website for **Srivathsan V**, a Computer Science and Engineering student and aspiring full-stack developer.
+
+This is a real implementation task. Do not merely produce a concept, wireframe, design description, or static mockup. Create the working application, implement all required interactions, run available checks, inspect the result, and fix errors.
+
+The final experience should be visually memorable, playful, fluid, technically credible, and professional enough for recruiters, freelance clients, developers, and potential collaborators.
+
+**Do not stop after generating the first version. Review the entire website against the requirements below and refine it until it is production-ready within the available environment.**
+
+## 2. Non-negotiable requirements
+
+- Primary identity: Srivathsan V.
+- Professional positioning: Aspiring full-stack developer building practical software.
+- Visual theme: black and electric yellow.
+- Mandatory typeface: **Titan One everywhere, without intentionally introducing any secondary font family.**
+- Design character: experimental, bubbly, expressive, fluid, modern and polished.
+- Portrait: stylized personal portrait when an actual photo is supplied.
+- Framework: React + Vite.
+- Responsive: mobile-first and fully functional across phones, tablets, laptops and desktop displays.
+- Main projects: exactly two featured projects — PCBMS / GraminConnect and Kanthazon.
+- Do not include the marketing attribution project, SignalSynch, hackathons or a hackathon section.
+- Do not invent credentials, awards, metrics, endorsements, user counts, employment, project functionality or technical accomplishments.
+- No broken links, dead buttons, decorative controls pretending to work, or unfinished placeholder sections in the final result.
+
+## 3. Personal profile and source of truth
+
+Use the following profile details.
+
+**Name:** Srivathsan V.
+
+**Headline:** Computer Science and Engineering Student | Aspiring Full-Stack Developer
+
+**Professional summary:**
+
+"Computer Engineering student actively learning and practising full-stack development. Passionate about building functional web applications, understanding core systems, and learning through hands-on project experience."
+
+**Interests:** Web development, database-driven applications, software engineering, AI and cloud computing, and photography.
+
+**Professional goal:** Pursue full-stack development and software engineering opportunities, contribute to useful software projects, and continue improving through practical experience.
+
+**GitHub:** https://github.com/srivathsan26
+
+**LinkedIn:** https://www.linkedin.com/in/srivathsan26
+
+**Professional email:** srivathsan026@gmail.com
+
+Use these details to write concise, natural, professional website copy. Avoid generic claims such as "visionary tech leader", "expert engineer", "10x developer", or "revolutionising the world".
+
+Do not publish my home address or personal phone number. Do not expose private information from an uploaded document in page source, metadata or public content.
+
+If a detail is uncertain, omit it or mark it for my review instead of inventing an answer.
+
+## 4. Visual identity and design system
+
+Create a recognisable personal brand, not a generic developer template.
+
+### Colours
+
+Use CSS variables and maintain consistency throughout the website.
+
+- Background: #080808
+- Primary accent: #F5E900
+- Elevated surfaces: #171717
+- Primary text: #FFFFFF
+- Secondary text: #B0B0B0
+- Borders: subtle dark grey with occasional yellow emphasis
+
+Use yellow for important actions, interactive highlights, selected states, outlines and expressive graphics. Do not fill every component with yellow.
+
+Maintain strong text contrast and prevent yellow text on bright yellow backgrounds.
+
+### Mandatory typography: Titan One
+
+Titan One must be the sole intentional font family throughout the website: headings, body text, buttons, navigation, labels, forms, project descriptions, terminal, footer and all other UI elements.
+
+Load Titan One from the official Google Fonts stylesheet or another legitimate source.
+
+Use a global font declaration covering the page, controls, form fields and interactive components. Avoid component libraries or CSS defaults that silently introduce other typefaces.
+
+If the font service fails, provide a generic system fallback without intentionally selecting another designed typeface. Ensure the application remains usable.
+
+Because Titan One is heavy, compensate with appropriate font sizes, line heights, paragraph widths, spacing and short copy. Do not solve readability problems by introducing a second font.
+
+Suggested starting sizes:
+
+- Hero name: clamp(3.5rem, 11vw, 9rem)
+- Section headings: clamp(2rem, 5vw, 4.5rem)
+- Body copy: clamp(0.9rem, 1.2vw, 1.1rem)
+- Small labels: readable, never excessively tiny
+
+These values are starting points. Adjust them after testing real content at different viewport sizes.
+
+### Shape language
+
+- Organic yellow blobs and floating circles.
+- Rounded, pill-shaped buttons.
+- Soft, irregular card shapes used selectively.
+- Layered dark surfaces.
+- Subtle yellow glows.
+- Generous spacing and clear visual hierarchy.
+- Occasional oversized typography and asymmetric compositions.
+
+Avoid excessive glassmorphism, excessive gradients, random decorative icons, cluttered dashboards and generic template layouts.
+
+## 5. Website architecture
+
+Create a polished single-page portfolio with smooth navigation and detailed expandable project case studies. Use reusable React components and a maintainable project structure.
+
+### Section 1 — Navigation
+
+Create a responsive navigation bar with:
+
+- A text-based SRIVATHSAN brand mark.
+- About.
+- Projects.
+- Skills.
+- Experience.
+- Contact.
+- A visible resume action when a valid resume file is available.
+
+Requirements:
+
+- Smooth scrolling to sections.
+- Active section indicator.
+- Compact mobile navigation with a working menu button.
+- Proper keyboard operation and focus states.
+- A sticky or fixed header that does not obscure section headings.
+- Escape-key support to close the mobile menu.
+- Correct behaviour when navigation items are selected.
+
+Do not use a full-screen navigation overlay on desktop unless it serves a clear design purpose.
+
+### Section 2 — Hero
+
+This is the most important visual section.
+
+Create a striking, full-viewport-inspired opening with:
+
+**Eyebrow:** COMPUTER SCIENCE STUDENT · ASPIRING FULL-STACK DEVELOPER
+
+**Main headline:**
+
+"HI, I'M SRIVATHSAN."
+
+**Supporting headline:**
+
+"I BUILD THINGS FOR THE WEB."
+
+**Supporting description:**
+
+"Exploring full-stack development through practical projects, databases and interactive web experiences."
+
+Primary CTA: "EXPLORE MY WORK"
+
+Secondary CTA: "LET'S CONNECT"
+
+Include:
+
+- Oversized Titan One typography.
+- Black canvas with electric-yellow organic shapes.
+- A stylized personal portrait placed within the composition when a real image is supplied.
+- Smooth entrance animation.
+- A subtle scroll indicator.
+- Small animated visual elements that react to pointer movement.
+- Strong responsive composition on small screens.
+
+Portrait rules:
+
+Do not fabricate a realistic image of me. If no portrait is available, create an abstract silhouette, geometric avatar or decorative placeholder that can be replaced easily. Make the absence of a real portrait look intentional.
+
+Do not allow the portrait or decorative animation to compete with the main headline.
+
+### Section 3 — About me
+
+Section heading: "A LITTLE ABOUT ME."
+
+Describe my journey from a Diploma in Computer Engineering to a B.E. in Computer Science and Engineering.
+
+Emphasise:
+
+- Learning software development through practice.
+- Building functional web applications.
+- Understanding frontend, backend and database integration.
+- Improving programming and problem-solving skills.
+- Interest in AI and cloud computing.
+- Photography as a personal interest.
+
+Keep the section personal, concise and credible.
+
+Do not fabricate a dramatic personal story or unverified career achievements.
+
+Include an optional short "How I approach building software" subsection:
+
+1. Understand the problem.
+2. Design the experience and structure.
+3. Implement the functionality.
+4. Test and improve.
+5. Learn from the result.
+
+Present this as an approach, not a claim of formal engineering methodology certification.
+
+### Section 4 — Featured projects
+
+This section must contain exactly two featured projects.
+
+Do not add sample projects, invented portfolio pieces, hackathons or unrelated project cards.
+
+#### Project A — PCBMS / GraminConnect
+
+Project URL: https://pcbmsgraminconnect.vercel.app/
+
+Project title: Personalized Community Banking Management System
+
+Short description:
+
+"A community banking management system exploring role-based access, banking workflows, database-driven applications and full-stack architecture."
+
+The supplied profile describes this project as using Django, React and MySQL. Verify the actual repository and application before making more specific implementation claims. Do not automatically replace its database or technology stack with a guess.
+
+Potential case-study topics, only where supported by the implementation:
+
+- Problem the application is designed to address.
+- Target users and role-based access.
+- Banking or loan-related workflows actually implemented.
+- Frontend/backend architecture.
+- Database structure.
+- Authentication and authorization.
+- Challenges encountered.
+- Testing and future improvements.
+
+Provide a working "VIEW LIVE PROJECT" button linking to the supplied URL.
+
+Add a GitHub button only after identifying the correct public repository and confirming the URL.
+
+Do not claim real banking integrations, production deployment for financial institutions, real customer data, security certification, or complete functionality without evidence.
+
+If the supplied website cannot be inspected, state nothing about unverified functionality. Keep the project description limited to known facts.
+
+#### Project B — Kanthazon
+
+Project title: Kanthazon — E-commerce Website
+
+Description:
+
+"An e-commerce project built to practise full-stack integration, database connectivity, shopping-cart functionality and UPI QR payment handling."
+
+Known technologies from my project history:
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+
+Known functionality includes a home page, About and Contact pages, cart, login and billing. UPI QR payment integration was attempted.
+
+Represent the project honestly. Do not claim that payment transactions reliably complete, that the site is a production-ready store, or that it has order tracking or order history unless verified.
+
+Include:
+
+- Project overview.
+- Technologies used.
+- Implemented features.
+- A clear technical explanation.
+- Challenges and lessons learned.
+- Potential future improvements.
+
+My previous hosting address was https://kanthazon.ct.ws/home.html. Test the URL before using it as the public demo. If unavailable, show a repository link only if the correct repository is found and verified.
+
+Do not fabricate screenshots or show an unrelated website as a project preview.
+
+#### Project interaction design
+
+Use two large, visually distinctive project cards.
+
+On hover:
+
+- Slight elevation or tilt.
+- Controlled yellow glow.
+- Subtle movement of decorative shapes.
+- Clear feedback on interactive elements.
+
+On selection:
+
+- Open a detailed case study using a smooth route, page transition or accessible expandable panel.
+- Preserve browser history and back navigation where applicable.
+- Ensure the panel is keyboard accessible.
+- Allow closing with Escape when appropriate.
+
+Each project card must work on touchscreens without hover.
+
+### Section 5 — Skills and technologies
+
+Section heading: "MY TOOLKIT."
+
+Group technologies by domain.
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+- React
+
+**Backend and programming**
+- Python
+- PHP
+- Java
+- Django
+
+**Databases**
+- SQL
+- MySQL
+- Database design and management
+
+**Tools and deployment**
+- Git
+- GitHub
+- Visual Studio Code
+- XAMPP
+- Vercel
+- Netlify
+- InfinityFree
+
+**Areas of interest**
+- AI and machine learning
+- Cloud computing
+- Data science
+- DevOps
+- Cybersecurity
+
+These categories represent technologies and interests discussed in my profile, not proof of equal proficiency.
+
+Use honest labels such as "Practising", "Used in projects" and "Learning" where appropriate. Do not invent percentage-based proficiency, years of experience, certifications or skill scores.
+
+Create an interactive constellation, bubble field or grouped skill map. Clicking a technology may show a concise explanation of how it relates to my learning or projects.
+
+Ensure all skill information is also available as ordinary readable text. The interaction must not be required to understand the content.
+
+### Section 6 — Education
+
+Section heading: "MY LEARNING JOURNEY."
+
+Use the following information from my supplied profile.
+
+**Rajalakshmi Engineering College**
+- Bachelor of Engineering
+- Computer Science and Engineering
+- July 2026–2029
+
+**Meenakshi Krishnan Polytechnic College**
+- Diploma in Computer Engineering
+- July 2023–April 2026
+
+**Central Board of Secondary Education**
+- School education.
+- Dates and qualification details have not yet been confirmed.
+
+Present this as a vertical timeline or scroll-responsive sequence.
+
+Use subtle motion and clear date labels.
+
+Do not invent grades, CGPA, awards, academic ranks or school completion dates.
+
+### Section 7 — Experience
+
+Section heading: "EXPERIENCE & INVOLVEMENT."
+
+Include the following two entries.
+
+#### Young Indians (Yi) Chennai — MIS, YUVA REC
+
+- Start: October 2026.
+- Status: Present.
+- Organisation context: Yi YUVA Club at Rajalakshmi Engineering College.
+
+Description:
+
+"Supporting technology and information systems for club activities, including digital registration, websites, online forms, participant information and event-related systems."
+
+These describe the role's responsibilities. Only list specific completed deliverables after they have actually been implemented.
+
+Do not imply employment by a separate technology company.
+
+#### Femtosoft Technologies — Digital Marketing Intern
+
+- May 2025–May 2025.
+- Location: Pallavaram, Tamil Nadu, India.
+
+Description:
+
+"Completed a digital marketing internship involving SEO, SEM, social media marketing, content marketing, market research and lead generation. Gained practical exposure to business outreach, marketing and analytical work."
+
+Keep this experience concise and professional. Do not invent campaign results, revenue improvements, traffic increases or client numbers.
+
+### Section 8 — Personal interests
+
+Create a small section called "BEYOND THE CODE."
+
+Include photography as a personal interest.
+
+Use an elegant image-led layout if genuine photography images are supplied. Otherwise, use a subtle abstract visual rather than stock photographs that falsely imply they are my work.
+
+Do not add unverified hobbies or personal claims.
+
+### Section 9 — Contact
+
+Section heading: "LET'S BUILD SOMETHING."
+
+Supporting copy:
+
+"Interested in collaborating, discussing a project or sharing an opportunity? Let's connect."
+
+Include:
+
+- Email: srivathsan026@gmail.com
+- GitHub: https://github.com/srivathsan26
+- LinkedIn: https://www.linkedin.com/in/srivathsan26
+
+Implement:
+
+- Working email link using mailto.
+- Copy-email button with clipboard support and visible success/error feedback.
+- External social links with appropriate security attributes.
+- A clear closing CTA.
+- Responsive footer with copyright year generated dynamically.
+
+Do not create a nonfunctional contact form.
+
+If you include a contact form, make its behaviour explicit. Without a configured backend or form service, use a working mailto-based fallback and clearly communicate that the user's email application will open. Never show a false "message sent" success state.
+
+Do not expose a private phone number or residential address.
+
+## 6. Signature animations and interactions
+
+Use Framer Motion or Motion for React for carefully controlled UI animation.
+
+Implement the following where practical.
+
+### Liquid yellow shapes
+
+Create several yellow bubbles or organic shapes in the hero section.
+
+They may:
+
+- Drift slowly.
+- React gently to pointer movement.
+- Use spring-like movement.
+- Change scale subtly.
+- Respond to scrolling.
+
+Prefer CSS, SVG or lightweight canvas effects over a large 3D engine.
+
+Do not create an animated background that blocks text, drains battery or causes performance issues.
+
+### Magnetic buttons
+
+Buttons may move subtly toward the pointer on desktop.
+
+Keep the hit area stable, avoid excessive movement and preserve normal touch interaction.
+
+### Scroll reveals
+
+Use subtle entrance transitions for section content. Do not hide the entire page until an animation runs.
+
+### Project transitions
+
+Create a polished transition between project cards and case studies. Use appropriate focus management and browser navigation.
+
+### Interactive skill constellation
+
+Provide visible hover and focus states. Every node must also be usable by keyboard and touchscreen.
+
+### Optional terminal Easter egg
+
+A small terminal-inspired interactive panel may accept safe, predefined commands:
+
+- help
+- about
+- projects
+- skills
+- experience
+- contact
+
+Use an explicit command allowlist. Never execute arbitrary shell commands or expose secrets.
+
+This is a secondary feature, not the primary navigation.
+
+### Reduced-motion support
+
+Respect the operating system's reduced-motion preference.
+
+When reduced motion is enabled:
+
+- Disable or substantially reduce pointer-following motion.
+- Avoid large scroll transitions.
+- Replace complex movement with simple opacity or static states.
+- Keep every interaction functional.
+
+Do not autoplay sound. If a sound feature is ever added, keep it optional and off by default.
+
+## 7. Technical implementation
+
+Use the following stack unless a genuine environment limitation requires an adjustment.
+
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion / Motion for React
+- Lucide React for icons
+
+Avoid unnecessary dependencies and do not introduce a backend unless it is genuinely required.
+
+### Code quality
+
+- Use reusable components.
+- Use semantic HTML.
+- Keep project data and other content separate from layout components.
+- Maintain clear component boundaries.
+- Use TypeScript types where useful.
+- Keep styles organised and remove unused code.
+- Use correct React keys.
+- Avoid direct DOM manipulation where React state is appropriate.
+- Handle external links safely.
+- Ensure buttons have the correct type and behaviour.
+- Avoid broken imports, missing assets and console errors.
+
+### Suggested project structure
+
+src/
+  components/
+    Navbar.tsx
+    Hero.tsx
+    About.tsx
+    Projects.tsx
+    ProjectCaseStudy.tsx
+    Skills.tsx
+    Education.tsx
+    Experience.tsx
+    BeyondCode.tsx
+    Contact.tsx
+    Footer.tsx
+    MotionShapes.tsx
+  data/
+    profile.ts
+    projects.ts
+    skills.ts
+    experience.ts
+  hooks/
+  assets/
+  styles/
+    globals.css
+  App.tsx
+  main.tsx
+
+This is a suggested structure. Adapt it to the generated project's actual conventions.
+
+### Font implementation
+
+Load Titan One from Google Fonts using a stylesheet link or equivalent supported method.
+
+Use a global CSS rule for the font family, including headings, paragraphs, links, buttons, input controls, textareas, select elements and custom widgets.
+
+Do not add a second designed typeface for body text, code or navigation.
+
+If the font cannot load, fall back to a generic system sans-serif so the site remains functional.
+
+### Responsive design
+
+Use mobile-first CSS and test at these approximate viewport sizes:
+
+- 320 × 640
+- 375 × 812
+- 768 × 1024
+- 1024 × 768
+- 1440 × 900
+- 1920 × 1080
+
+Requirements:
+
+- No horizontal page overflow.
+- No clipped headings.
+- No overlapping hero content.
+- No off-screen navigation.
+- No tiny touch targets.
+- No project cards that require hover.
+- No text that becomes unreadable on mobile.
+- No broken sticky-header offsets.
+- Appropriate portrait and project-image scaling.
+
+Prefer fluid spacing and typography with clamp(), CSS Grid and Flexbox.
+
+## 8. Accessibility and usability
+
+- Use semantic landmarks and logical heading hierarchy.
+- Provide visible keyboard focus.
+- Support keyboard navigation for all interactive controls.
+- Use descriptive accessible labels.
+- Provide alternative text for meaningful images.
+- Mark decorative shapes as hidden from assistive technology.
+- Ensure suitable colour contrast.
+- Respect reduced-motion preferences.
+- Do not communicate state through colour alone.
+- Make modals and mobile menus accessible.
+- Avoid unnecessary flashing, pulsing or constant movement.
+
+The website must remain usable even when JavaScript animations fail.
+
+## 9. Performance, SEO and security
+
+### Performance
+
+- Optimise image dimensions and file sizes.
+- Lazy-load below-the-fold images.
+- Avoid unnecessary large animation libraries or duplicate dependencies.
+- Prevent layout shifts from font and image loading.
+- Keep decorative effects lightweight.
+- Avoid loading unnecessary remote assets.
+- Use local assets when appropriate.
+
+### SEO
+
+Set:
+
+- Page title: Srivathsan V | Full-Stack Developer Portfolio
+- Meta description: Computer Science engineering student building practical web applications and exploring full-stack development.
+- Theme colour: #080808
+- Appropriate Open Graph title, description and preview image.
+- Favicon.
+- Canonical URL only once the actual production domain is known.
+- Sitemap and robots.txt where appropriate.
+
+Use structured metadata only for facts that are genuinely supported.
+
+### Security and privacy
+
+- Do not include API keys, secrets or private information in client-side source.
+- Do not collect unnecessary visitor information.
+- Do not expose residential address or private phone number.
+- Do not include a fake authentication flow or fake database.
+- Do not claim analytics or contact submissions work unless actually configured.
+- Do not introduce a backend merely to make the project look more sophisticated.
+
+## 10. Hosting and deployment
+
+Prepare the application for deployment on Vercel.
+
+Ensure:
+
+- A valid package.json.
+- Correct Vite configuration.
+- A working development command.
+- A working production build command.
+- Appropriate single-page application fallback configuration if required.
+- All asset paths work after deployment.
+- No hardcoded local development URLs in production.
+- No dependency on files that exist only in the development environment.
+
+A custom domain can be connected later. Do not invent or register a domain automatically.
+
+## 11. Quality assurance — mandatory
+
+Before declaring the project complete, perform the following checks.
+
+### Build and runtime
+
+1. Install or resolve the necessary dependencies.
+2. Run the available build command.
+3. Fix TypeScript and compilation errors.
+4. Fix missing modules and broken asset references.
+5. Check the browser console where browser testing is available.
+6. Verify that all sections render.
+7. Verify that navigation and all buttons perform their advertised actions.
+
+### Functional tests
+
+Test:
+
+- Navigation to each section.
+- Mobile menu open, close and Escape behaviour.
+- Hero CTA actions.
+- PCBMS live project link.
+- Kanthazon link if verified.
+- Project case-study open and close behaviour.
+- Keyboard navigation and focus visibility.
+- Copy-email behaviour.
+- Email and social links.
+- Resume action only when a valid file is available.
+- Skill interactions.
+- Contact form fallback if included.
+- Reduced-motion mode.
+- Browser back navigation where relevant.
+
+### Responsive tests
+
+Inspect the site at narrow mobile, tablet and desktop widths.
+
+Correct horizontal overflow, clipped text, overlapping content, inaccessible controls and excessive animation.
+
+### Final audit
+
+Search the source for:
+
+- Placeholder text.
+- TODOs that affect required functionality.
+- Fake metrics.
+- Invented credentials.
+- Dead links.
+- Unused assets.
+- Broken imports.
+- Unexpected font declarations.
+- Console errors.
+
+Fix all issues that can be resolved in the environment.
+
+If an external URL cannot be checked, disclose that limitation rather than pretending it was tested.
+
+## 12. Completion criteria
+
+The website is complete only when:
+
+- The application runs.
+- The production build succeeds.
+- The design is coherent and polished.
+- Titan One is the only intentional font family.
+- Black and electric yellow dominate the visual identity.
+- The website works on mobile and desktop.
+- All primary navigation and CTAs work.
+- There are exactly two featured projects: PCBMS and Kanthazon.
+- There is no hackathon section.
+- The education and experience sections reflect the supplied profile.
+- No unsupported claims or invented achievements appear.
+- Animations respect reduced-motion settings.
+- Contact information is functional and privacy-conscious.
+- Any remaining external dependency or unverified link is clearly documented.
+
+## 13. Final execution instructions
+
+Begin by examining the available project environment and creating the application files.
+
+Then implement the full website, run the available checks, inspect the result and refine the design.
+
+Do not stop to ask about nonessential styling decisions. Use the specified brand identity and sensible defaults.
+
+If a critical asset is missing, such as my actual portrait or a final resume PDF, make the rest of the site work without it and provide a clear place to add the asset later.
+
+Do not invent missing personal facts.
+
+When finished, report:
+
+1. What was implemented.
+2. The final project structure.
+3. Which functionality was tested.
+4. Whether the production build succeeded.
+5. Any links or assets that remain unverified.
+6. How to run and deploy the website.
+
+**Final creative direction:** an expressive, liquid, black-and-yellow digital portfolio with bold Titan One typography, fluid interactions, a strong personal identity and credible engineering case studies. It should feel memorable at first glance and professional under close inspection.
