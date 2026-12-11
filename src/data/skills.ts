@@ -68,7 +68,7 @@ export const ALL_SKILLS: SkillItem[] = [
     category: "backend",
     categoryLabel: "Backend & Systems",
     status: "Used in projects",
-    note: "Server-side scripting, form handling, session control, and MySQL integration in Kanthazon.",
+    note: "Java backend services, HTTP request handling, authentication and JDBC integration in DOSTATOK.",
   },
   {
     name: "Java",
@@ -84,7 +84,7 @@ export const ALL_SKILLS: SkillItem[] = [
     category: "databases",
     categoryLabel: "Databases",
     status: "Used in projects",
-    note: "Relational database modeling, foreign keys, transactions, and queries for PCBMS & Kanthazon.",
+    note: "Relational database modeling and SQL queries for PCBMS; SQLite persistence and JDBC integration in DOSTATOK.",
   },
   {
     name: "SQL",
