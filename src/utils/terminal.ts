@@ -64,10 +64,10 @@ export function executeTerminalCommand(input: string): CommandResult {
           "   - Stack: React, Django, MySQL, REST APIs, Vercel",
           "   - Live: https://pcbmsgraminconnect.vercel.app/",
           "",
-          "2. Kanthazon",
-          "   - Full-stack E-commerce & UPI QR payment exploration",
-          "   - Stack: HTML, CSS, JavaScript, PHP, MySQL",
-          "   - Codebase verified on GitHub",
+          "2. DOSTATOK — Personal Finance Management System",
+          "   - Finance records, authentication and database-backed workflows",
+          "   - Stack: Java, React, SQLite, JDBC, Vite",
+          "   - GitHub: https://github.com/srivathsan26/DOSTATOK",
         ],
       };
 
@@ -76,8 +76,8 @@ export function executeTerminalCommand(input: string): CommandResult {
         output: [
           "CORE TOOLKIT:",
           "  Frontend : React, JavaScript, HTML, CSS",
-          "  Backend  : Django, Python, PHP, Java",
-          "  Databases: MySQL, SQL, Relational Schema Design",
+          "  Backend  : Django, Python, Java",
+          "  Databases: MySQL, SQLite, SQL, Relational Schema Design",
           "  Tools    : Git, GitHub, VS Code, XAMPP, Vercel, Netlify",
           "  Interests: AI & Machine Learning, Cloud Computing, DevOps",
         ],
