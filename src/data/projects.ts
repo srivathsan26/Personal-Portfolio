@@ -26,61 +26,61 @@ export const FEATURED_PROJECTS: ProjectData[] = [
     title: "PCBMS / GraminConnect",
     badge: "Personalized Community Banking Management System",
     shortDescription:
-      "A community banking management system exploring role-based access, banking workflows, database-driven applications and full-stack architecture.",
-    technologies: ["React", "Django", "MySQL", "REST APIs", "Vercel"],
+      "A full-stack community banking application built to manage customer accounts, transactions, loans and staff workflows with role-based access control.",
+    technologies: ["React", "Django", "Python", "MySQL", "REST APIs"],
     liveUrl: "https://pcbmsgraminconnect.vercel.app/",
     githubUrl: "https://github.com/srivathsan26/personalized-community-banking-management-system",
     hostingStatus: "live",
-    hostingStatusNote: "Active deployment live on Vercel",
+    hostingStatusNote: "Live demo deployment",
     caseStudy: {
       problem:
-        "Local and community financial collectives often struggle with transparent record management, tracking individual member savings, processing loan schedules, and enforcing clear authorization boundaries between community members and coordinators.",
+        "Community banking workflows involve sensitive customer, account, transaction and loan records. The application brings these workflows into one role-aware system.",
       targetUsers:
-        "Community banking members, loan review coordinators, and village/neighborhood administrators needing dedicated role-segregated portals.",
+        "Customers and bank staff working in field officer, customer service executive, loan officer and branch manager roles.",
       architecture:
-        "Decoupled full-stack architecture featuring a dynamic React frontend communicating with a structured Django backend. Relational MySQL persistence enforces schema integrity for accounts, transactional ledgers, and authentication credentials.",
+        "React frontend connected to a Django backend and MySQL relational database. Backend endpoints and role checks support the application's account, transaction and loan workflows.",
       implementedFeatures: [
-        "Role-based authentication routing separating members, officers, and administrators",
-        "Community member registration and personalized account overview",
-        "Deposit and withdrawal tracking with relational audit timestamps",
-        "Loan request submission and administrative review workflow",
-        "Tabular transaction ledger views with real-time balance calculations",
+        "Role-based access for Field Officer, Customer Service Executive, Loan Officer and Branch Manager",
+        "Customer and account management",
+        "Transaction records and account workflows",
+        "Loan and credit-card related workflows",
+        "Frontend, backend and database integration",
       ],
       challenges:
-        "Ensuring state synchronization between the asynchronous React client and Django transactional constraints, while designing a normalized MySQL schema capable of preventing invalid withdrawal states.",
+        "Building the frontend, backend and relational data layer as one consistent application, while keeping staff permissions aligned with their responsibilities.",
       futureImprovements:
-        "Integrating SMS / WhatsApp notification alerts for transaction receipts, automated monthly statement generation, and progressive offline caching for low-connectivity rural usage.",
+        "Add broader automated integration tests, production-grade monitoring and independently verified deployment hardening.",
     },
   },
   {
-    id: "kanthazon",
-    title: "Kanthazon — E-commerce Website",
-    badge: "Full-Stack E-Commerce & Payment Flow Prototype",
+    id: "dostatok",
+    title: "DOSTATOK — Personal Finance Management System",
+    badge: "Java OOP & Database Management Project",
     shortDescription:
-      "An e-commerce project built to practise full-stack integration, database connectivity, shopping-cart functionality and UPI QR payment handling.",
-    technologies: ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "UPI QR Flow"],
-    liveUrl: null, // Legacy host kanthazon.ct.ws is inactive/dormant
-    githubUrl: "https://github.com/srivathsan26/kanthazon",
+      "A personal finance application for managing income, expenses, accounts, investments, assets, loans and financial goals.",
+    technologies: ["Java", "React", "SQLite", "JDBC", "Vite"],
+    liveUrl: null,
+    githubUrl: "https://github.com/srivathsan26/DOSTATOK",
     hostingStatus: "educational-demo",
-    hostingStatusNote:
-      "Repository verified on GitHub. Free-tier InfinityFree host (kanthazon.ct.ws) is currently dormant; full codebase & architecture documented below.",
+    hostingStatusNote: "Source code available on GitHub; local application, not a public hosted demo.",
     caseStudy: {
       problem:
-        "Understanding fundamental e-commerce mechanics from first principles: building an interactive product store, managing persistent client-side shopping carts, writing server-side PHP data handling, and experimenting with India's UPI QR instant payment interface.",
+        "Personal financial information can be scattered across separate records. DOSTATOK provides a single application for organising common personal finance records.",
+      targetUsers:
+        "Individuals who want to record and review their personal financial activity.",
       architecture:
-        "Classic multi-tier web application built with semantic HTML/CSS and vanilla JavaScript for real-time cart calculations and DOM interactions, backed by PHP handling server sessions, customer credentials, and relational MySQL database queries.",
+        "React and Vite frontend communicating with a Java HttpServer backend. Java services apply application rules, JDBC repositories access SQLite, and authentication uses server-managed sessions.",
       implementedFeatures: [
-        "Interactive storefront catalog showcasing products with price and category filtering",
-        "Dedicated navigation with About and Contact communication channels",
-        "Client-side shopping cart with dynamic item incrementing, quantity controls, and total math",
-        "PHP session-based user authentication and login state management",
-        "Customer billing and checkout form data capture into MySQL tables",
-        "Experimental UPI QR code generation interface allowing customers to scan and simulate payment",
+        "User registration, login and session-based authentication",
+        "Password hashing and backend-side ownership checks",
+        "Personal finance records for income, expenses, accounts and investments",
+        "Additional finance modules for assets, loans and goals",
+        "Java backend and SQLite database integration",
       ],
       challenges:
-        "Handling session states across page transitions without a single-page application framework, and navigating the constraints of free-tier PHP hosting environments while attempting mobile QR payment handoffs.",
+        "Connecting a Java backend to a modern React interface without a heavyweight framework, while enforcing authentication and record ownership at the server.",
       futureImprovements:
-        "Migrating to modern tokenized payment gateway APIs (e.g., Razorpay/Stripe webhooks), implementing true asynchronous transaction verification, and converting the frontend to modern React components.",
+        "Continue validating financial calculations and end-to-end browser workflows; add deployment and operational hardening only after security and reliability testing.",
     },
   },
 ];
