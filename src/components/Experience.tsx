@@ -1,5 +1,5 @@
 import React from "react";
-import { Briefcase, Calendar, MapPin, Building, CheckCircle2 } from "lucide-react";
+import { Calendar, MapPin, Building, CheckCircle2 } from "lucide-react";
 import { EXPERIENCE_LIST } from "../data/experience";
 
 export const Experience: React.FC = () => {
@@ -38,7 +38,9 @@ export const Experience: React.FC = () => {
                   <span className="text-xs font-bold text-[#A0A0A0] flex items-center gap-2">
                     <span
                       className={`w-2 h-2 rounded-full ${
-                        exp.status === "active" ? "bg-emerald-400" : "bg-[#777777]"
+                        exp.status === "active"
+                          ? "bg-emerald-400"
+                          : "bg-[#777777]"
                       }`}
                     />
                     {exp.status === "active" ? "Current Involvement" : "Completed"}
@@ -74,10 +76,10 @@ export const Experience: React.FC = () => {
                   {exp.description}
                 </p>
 
-                {/* Key Responsibilities */}
+                {/* Responsibilities or Exposure */}
                 <div className="space-y-2.5 bg-[#121212] p-5 rounded-2xl border border-[#222222]">
                   <p className="text-[11px] font-black uppercase tracking-wider text-[#888888] mb-2">
-                    SCOPE & RESPONSIBILITIES:
+                    {exp.sectionHeading}:
                   </p>
                   {exp.responsibilities.map((resp, rIdx) => (
                     <div
@@ -93,7 +95,9 @@ export const Experience: React.FC = () => {
 
               <div className="mt-6 pt-4 border-t border-[#252525] flex items-center justify-between text-xs text-[#777777]">
                 <span>Verified profile experience</span>
-                <span className="text-[#F5E900] font-bold">Practical Exposure</span>
+                <span className="text-[#F5E900] font-bold">
+                  {exp.status === "active" ? "Active Role" : "Practical Exposure"}
+                </span>
               </div>
             </div>
           ))}

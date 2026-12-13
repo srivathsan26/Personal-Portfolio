@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowUp, Github, Linkedin, Mail, Heart } from "lucide-react";
+import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
 import { PROFILE } from "../data/profile";
 
 export const Footer: React.FC = () => {
@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
             <span className="w-2.5 h-2.5 rounded-full bg-[#F5E900] shadow-[0_0_8px_#F5E900]" />
           </div>
           <p className="text-xs text-[#808080] max-w-sm">
-            Computer Science & Engineering Student · Aspiring Full-Stack Developer building practical software.
+            Full-Stack Developer · Computer Science Engineering Student building practical software.
           </p>
         </div>
 

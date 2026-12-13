@@ -8,22 +8,22 @@ const SAMPLE_SKILLS: SkillItem[] = [
     name: "React",
     category: "frontend",
     categoryLabel: "Frontend",
-    status: "Used in projects",
+    status: "Project Experience",
     note: "Modern component architecture",
   },
   {
     name: "Django",
     category: "backend",
-    categoryLabel: "Backend & Systems",
-    status: "Used in projects",
+    categoryLabel: "Backend",
+    status: "Project Experience",
     note: "REST APIs in Python",
   },
   {
-    name: "MySQL",
+    name: "SQLite",
     category: "databases",
     categoryLabel: "Databases",
-    status: "Used in projects",
-    note: "Relational modeling",
+    status: "Project Experience",
+    note: "Embedded relational storage in DOSTATOK",
   },
 ];
 
@@ -42,6 +42,12 @@ test("filterSkills filters accurately by search query across name, note and stat
   const result = filterSkills(SAMPLE_SKILLS, "all", "python");
   assert.equal(result.length, 1);
   assert.equal(result[0].name, "Django");
+});
+
+test("filterSkills finds SQLite separately from MySQL", () => {
+  const result = filterSkills(SAMPLE_SKILLS, "databases", "dostatok");
+  assert.equal(result.length, 1);
+  assert.equal(result[0].name, "SQLite");
 });
 
 test("formatClipboardFeedback outputs polite user feedback", () => {

@@ -1,5 +1,5 @@
 import React from "react";
-import { Terminal, Database, Code, Cpu, Camera, CheckCircle2 } from "lucide-react";
+import { Database, Code, Cpu, Camera } from "lucide-react";
 import { PROFILE } from "../data/profile";
 
 export const About: React.FC = () => {
@@ -29,28 +29,28 @@ export const About: React.FC = () => {
               <div className="absolute top-0 left-0 right-0 h-1.5 bg-[#F5E900]/80" />
 
               <p className="text-white font-black text-xl sm:text-2xl mb-4 leading-snug">
-                "Computer Engineering student actively learning and practising full-stack development."
+                "Focused on full-stack development and building practical software applications."
               </p>
 
+              <p className="mb-4">{PROFILE.summary}</p>
+
               <p className="mb-4">
-                My journey began with a hands-on{" "}
+                After completing my{" "}
                 <span className="text-white font-bold">
                   Diploma in Computer Engineering
                 </span>{" "}
-                at Meenakshi Krishnan Polytechnic College, where I developed a fascination for how code directly interfaces with databases, machines, and networks.
-              </p>
-
-              <p className="mb-4">
-                I am currently continuing my academic and engineering growth pursuing a{" "}
+                at Meenakshi Krishnan Polytechnic College (2023–2026) with a{" "}
                 <span className="text-[#F5E900] font-bold">
-                  Bachelor of Engineering in Computer Science and Engineering
+                  9.24/10 CGPA (First Class with Distinction)
+                </span>
+                , I joined{" "}
+                <span className="text-white font-bold">
+                  Rajalakshmi Engineering College, Chennai
                 </span>{" "}
-                at Rajalakshmi Engineering College.
+                via lateral entry to pursue my B.E. in Computer Science and Engineering (2026–2029).
               </p>
 
-              <p className="text-[#B0B0B0]">
-                I believe that real engineering competence is forged by building functional web applications, understanding core systems, and learning through hands-on project experience.
-              </p>
+              <p className="text-[#B0B0B0]">{PROFILE.goal}</p>
             </div>
 
             {/* Core Interest Pillars */}
@@ -60,9 +60,11 @@ export const About: React.FC = () => {
                   <Code className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-base mb-1">Full-Stack Web</h3>
+                  <h3 className="text-white font-bold text-base mb-1">
+                    Full-Stack Development
+                  </h3>
                   <p className="text-xs text-[#A0A0A0] leading-normal">
-                    React interfaces connected to Python / Django and PHP backends.
+                    Integrating React & TypeScript interfaces with Python/Django and Java backends.
                   </p>
                 </div>
               </div>
@@ -72,9 +74,11 @@ export const About: React.FC = () => {
                   <Database className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-base mb-1">Database Systems</h3>
+                  <h3 className="text-white font-bold text-base mb-1">
+                    Database-Driven Systems
+                  </h3>
                   <p className="text-xs text-[#A0A0A0] leading-normal">
-                    Relational schema design, SQL queries, and transactional integrity in MySQL.
+                    Relational schema design, SQL queries, and persistence across MySQL and SQLite (JDBC).
                   </p>
                 </div>
               </div>
@@ -84,9 +88,11 @@ export const About: React.FC = () => {
                   <Cpu className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-base mb-1">AI & Cloud Focus</h3>
+                  <h3 className="text-white font-bold text-base mb-1">
+                    AI & Cloud Computing
+                  </h3>
                   <p className="text-xs text-[#A0A0A0] leading-normal">
-                    Evolving knowledge in machine learning, cloud pipelines, and modern APIs.
+                    Exploring AI-assisted tools, cloud architectures, and scalable software engineering.
                   </p>
                 </div>
               </div>
@@ -96,9 +102,11 @@ export const About: React.FC = () => {
                   <Camera className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-base mb-1">Visual Arts & Photography</h3>
+                  <h3 className="text-white font-bold text-base mb-1">
+                    Photography
+                  </h3>
                   <p className="text-xs text-[#A0A0A0] leading-normal">
-                    Keen eye for framing, contrast, light, and aesthetic balance beyond code.
+                    Sharpening visual framing, contrast, natural lighting, and composition beyond code.
                   </p>
                 </div>
               </div>
@@ -109,7 +117,7 @@ export const About: React.FC = () => {
           <div className="lg:col-span-5 bg-[#141414] p-8 sm:p-9 rounded-[2.5rem] border border-[#252525] flex flex-col justify-between">
             <div>
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-8 h-8 rounded-full bg-[#F5E900] flex items-center justify-center text-[#080808] font-black text-sm">
+                <div className="w-8 h-8 rounded-full bg-[#F5E900] flex items-center justify-center text-[#080808] font-black text-sm shrink-0">
                   ⚡
                 </div>
                 <h3 className="text-white font-black text-lg sm:text-xl tracking-tight">
@@ -118,7 +126,7 @@ export const About: React.FC = () => {
               </div>
 
               <p className="text-xs sm:text-sm text-[#A0A0A0] mb-6">
-                A structured, practical workflow honed across each prototype and full-stack project:
+                A structured, practical workflow honed across independent full-stack applications:
               </p>
 
               <ol className="space-y-4">

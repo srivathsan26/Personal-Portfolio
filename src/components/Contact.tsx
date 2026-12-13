@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Mail, Github, Linkedin, Copy, Check, Send, ExternalLink, ArrowRight } from "lucide-react";
+import { Mail, Github, Linkedin, Copy, Check, Send, ExternalLink, FileText, Download } from "lucide-react";
 import { PROFILE } from "../data/profile";
 import { formatClipboardFeedback } from "../utils/filter";
 
@@ -157,6 +157,42 @@ export const Contact: React.FC = () => {
                 </div>
                 <ExternalLink className="w-4 h-4 text-[#777777] group-hover:text-[#F5E900] transition-colors" />
               </a>
+
+              {/* Resume Card (View in new tab + separate Download) */}
+              <div className="bg-[#141414] p-6 rounded-[2rem] border-2 border-[#242424] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="flex items-center gap-4">
+                  <div className="p-3 rounded-2xl bg-[#1d1d1d] text-[#F5E900]">
+                    <FileText className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h3 className="text-white font-black text-base">Resume</h3>
+                    <p className="text-xs text-[#8E8E8E]">PDF · Opens in new tab</p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2">
+                  <a
+                    href={PROFILE.resumePath}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#F5E900] text-[#080808] hover:bg-[#fffa65] font-black text-xs transition-all whitespace-nowrap"
+                    aria-label="Open resume PDF in a new browser tab"
+                  >
+                    <span>VIEW</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                  <a
+                    href={PROFILE.resumePath}
+                    download="Srivathsan_Resume.pdf"
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#1d1d1d] text-[#E0E0E0] hover:text-[#080808] hover:bg-[#F5E900] border border-[#303030] hover:border-[#F5E900] font-black text-xs transition-all whitespace-nowrap"
+                    aria-label="Download resume PDF"
+                    title="Download Resume PDF"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    <span>PDF</span>
+                  </a>
+                </div>
+              </div>
             </div>
 
             {/* Privacy notice banner */}

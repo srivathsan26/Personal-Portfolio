@@ -1,5 +1,5 @@
 import React from "react";
-import { Camera, Eye, Sun, Aperture, Sparkles } from "lucide-react";
+import { Camera, Eye, Sun, Aperture } from "lucide-react";
 
 export const BeyondCode: React.FC = () => {
   return (

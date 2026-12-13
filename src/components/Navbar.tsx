@@ -1,12 +1,8 @@
 import React, { useState, useEffect } from "react";
-import { Menu, X, FileText, ArrowUpRight } from "lucide-react";
+import { Menu, X, FileText, ArrowUpRight, Download } from "lucide-react";
 import { PROFILE } from "../data/profile";
 
-interface NavbarProps {
-  onOpenResumeModal?: () => void;
-}
-
-export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
+export const Navbar: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("hero");
   const [scrolled, setScrolled] = useState(false);
@@ -15,8 +11,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
     { label: "About", href: "#about", id: "about" },
     { label: "Projects", href: "#projects", id: "projects" },
     { label: "Skills", href: "#skills", id: "skills" },
+    { label: "Education", href: "#education", id: "education" },
     { label: "Experience", href: "#experience", id: "experience" },
-    { label: "Beyond Code", href: "#beyond-code", id: "beyond-code" },
     { label: "Contact", href: "#contact", id: "contact" },
   ];
 
@@ -25,7 +21,16 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 30);
 
-      const sectionIds = ["hero", "about", "projects", "skills", "experience", "beyond-code", "contact"];
+      const sectionIds = [
+        "hero",
+        "about",
+        "projects",
+        "skills",
+        "education",
+        "experience",
+        "beyond-code",
+        "contact",
+      ];
       const scrollPos = window.scrollY + 200;
 
       for (let i = sectionIds.length - 1; i >= 0; i--) {
@@ -66,7 +71,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
     };
   }, [mobileMenuOpen]);
 
-  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+  const handleNavClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
     e.preventDefault();
     setMobileMenuOpen(false);
     const target = document.querySelector(href);
@@ -90,12 +98,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
           : "bg-transparent border-b border-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4 sm:gap-6">
         {/* Brand Mark */}
         <a
           href="#hero"
           onClick={(e) => handleNavClick(e, "#hero")}
-          className="text-2xl sm:text-3xl font-black tracking-tight text-white hover:text-[#F5E900] transition-colors whitespace-nowrap shrink-0 flex items-center gap-2 group"
+          className="text-xl sm:text-3xl font-black tracking-tight text-white hover:text-[#F5E900] transition-colors whitespace-nowrap shrink-0 flex items-center gap-2 group"
           aria-label="Srivathsan V - Back to top"
         >
           <span>SRIVATHSAN</span>
@@ -104,7 +112,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
 
         {/* Desktop Nav Links */}
         <nav
-          className="hidden lg:flex items-center gap-6 xl:gap-8"
+          className="hidden lg:flex items-center gap-6 xl:gap-7"
           aria-label="Main Navigation"
         >
           {navLinks.map((link) => {
@@ -132,23 +140,20 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
           })}
         </nav>
 
-        {/* Actions (Resume + Mobile Hamburger) */}
-        <div className="flex items-center gap-3 shrink-0">
-          {/* Visible Resume Action */}
+        {/* Actions (Resume + Contact + Mobile Hamburger) */}
+        <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
           <a
             href={PROFILE.resumePath}
             target="_blank"
             rel="noopener noreferrer"
-            download="Srivathsan_V_Profile.pdf"
-            className="hidden sm:inline-flex items-center gap-2 bg-[#171717] hover:bg-[#F5E900] text-white hover:text-[#080808] border border-[#333333] hover:border-[#F5E900] px-4 py-2 rounded-full text-xs sm:text-sm tracking-wide transition-all duration-200 shadow-sm hover:shadow-[0_0_20px_rgba(245,233,0,0.4)] whitespace-nowrap font-bold"
-            aria-label="Download verified profile resume PDF"
+            className="group inline-flex items-center gap-1.5 sm:gap-2 bg-[#171717] hover:bg-[#F5E900] text-white hover:text-[#080808] border border-[#333333] hover:border-[#F5E900] px-3 sm:px-4 py-2 rounded-full text-xs sm:text-sm tracking-wide transition-all duration-200 shadow-sm hover:shadow-[0_0_20px_rgba(245,233,0,0.4)] whitespace-nowrap font-bold"
+            aria-label="Open resume PDF in a new browser tab"
           >
-            <FileText className="w-4 h-4" />
+            <FileText className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#F5E900] group-hover:text-[#080808] transition-colors" />
             <span>RESUME</span>
-            <ArrowUpRight className="w-3.5 h-3.5 opacity-70" />
+            <ArrowUpRight className="w-3.5 h-3.5 opacity-75 hidden sm:inline" />
           </a>
 
-          {/* Contact Button */}
           <a
             href="#contact"
             onClick={(e) => handleNavClick(e, "#contact")}
@@ -157,7 +162,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
             LET'S TALK
           </a>
 
-          {/* Mobile Menu Toggle */}
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -165,7 +169,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
             aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileMenuOpen}
           >
-            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {mobileMenuOpen ? (
+              <X className="w-6 h-6" />
+            ) : (
+              <Menu className="w-6 h-6" />
+            )}
           </button>
         </div>
       </div>
@@ -178,7 +186,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
           aria-label="Mobile Navigation Menu"
           className="lg:hidden fixed inset-0 top-20 bg-[#080808]/98 backdrop-blur-xl border-t border-[#222222] p-6 flex flex-col justify-between overflow-y-auto z-40"
         >
-          <nav className="flex flex-col gap-4 py-4" aria-label="Mobile Navigation">
+          <nav className="flex flex-col gap-3 py-4" aria-label="Mobile Navigation">
             {navLinks.map((link) => {
               const isActive = activeSection === link.id;
               return (
@@ -203,10 +211,21 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
               href={PROFILE.resumePath}
               target="_blank"
               rel="noopener noreferrer"
-              download="Srivathsan_V_Profile.pdf"
+              onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center gap-2 bg-[#171717] text-white border border-[#333333] hover:border-[#F5E900] py-3.5 rounded-full text-base font-bold transition-all"
             >
               <FileText className="w-5 h-5 text-[#F5E900]" />
+              <span>VIEW RESUME</span>
+              <ArrowUpRight className="w-4 h-4 text-[#F5E900]" />
+            </a>
+
+            <a
+              href={PROFILE.resumePath}
+              download="Srivathsan_Resume.pdf"
+              onClick={() => setMobileMenuOpen(false)}
+              className="w-full flex items-center justify-center gap-2 bg-[#121212] text-[#D0D0D0] hover:text-white border border-[#2a2a2a] hover:border-[#F5E900]/60 py-3 rounded-full text-sm font-bold transition-all"
+            >
+              <Download className="w-4 h-4 text-[#F5E900]" />
               <span>DOWNLOAD RESUME (PDF)</span>
             </a>
 

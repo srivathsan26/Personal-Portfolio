@@ -1,5 +1,16 @@
 import React, { useEffect, useRef } from "react";
-import { X, ExternalLink, Github, CheckCircle, AlertTriangle, Layers, Users, ShieldAlert, Sparkles } from "lucide-react";
+import {
+  X,
+  ExternalLink,
+  Github,
+  CheckCircle,
+  Layers,
+  Users,
+  ShieldAlert,
+  Sparkles,
+  UserCheck,
+  Clock,
+} from "lucide-react";
 import type { ProjectData } from "../data/projects";
 
 interface ProjectCaseStudyProps {
@@ -16,7 +27,6 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
   const modalRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
 
-  // Close on Escape key press
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape" && isOpen) {
@@ -39,6 +49,8 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
   }, [isOpen, onClose]);
 
   if (!isOpen || !project) return null;
+
+  const isInProgress = project.status === "Work in Progress";
 
   return (
     <div
@@ -66,10 +78,26 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
         </button>
 
         {/* Header */}
-        <div className="pr-12 mb-8">
-          <div className="inline-block text-[#F5E900] text-xs font-black tracking-widest uppercase mb-2">
-            DETAILED CASE STUDY
+        <div className="pr-12 mb-6">
+          <div className="flex flex-wrap items-center gap-3 mb-2">
+            <span className="text-[#F5E900] text-xs font-black tracking-widest uppercase">
+              DETAILED CASE STUDY
+            </span>
+            <span className="text-[#555555]">·</span>
+            <span className="text-xs font-bold text-[#B0B0B0]">
+              {project.projectType}
+            </span>
+            <span
+              className={`text-[11px] font-black px-3 py-0.5 rounded-full uppercase tracking-wider ${
+                isInProgress
+                  ? "bg-amber-400/20 text-amber-300 border border-amber-400/40"
+                  : "bg-emerald-400/15 text-emerald-300 border border-emerald-400/30"
+              }`}
+            >
+              {project.status}
+            </span>
           </div>
+
           <h2
             id="case-study-title"
             className="text-2xl sm:text-4xl font-black tracking-tight mb-2 text-white"
@@ -81,8 +109,23 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
           </p>
         </div>
 
-        {/* Tech Stack Pills / Separated list */}
-        <div className="flex flex-wrap items-center gap-2 mb-8">
+        {/* Sole Developer Clarification Banner (DOSTATOK) */}
+        {project.roleHighlight && (
+          <div className="mb-6 p-5 rounded-2xl bg-[#F5E900]/10 border-2 border-[#F5E900]/50">
+            <div className="flex items-center gap-2 text-[#F5E900] font-black text-sm sm:text-base mb-1.5">
+              <UserCheck className="w-5 h-5 shrink-0" />
+              <span>{project.roleHighlight}</span>
+            </div>
+            {project.roleClarification && (
+              <p className="text-xs sm:text-sm text-[#E5E5E5] leading-relaxed">
+                {project.roleClarification}
+              </p>
+            )}
+          </div>
+        )}
+
+        {/* Tech Stack */}
+        <div className="flex flex-wrap items-center gap-2 mb-6">
           <span className="text-xs text-[#888888] mr-2">TECH STACK:</span>
           {project.technologies.map((tech) => (
             <span
@@ -98,13 +141,13 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
         <div className="mb-8 p-4 rounded-2xl bg-[#171717] border border-[#2b2b2b] flex items-center gap-3">
           <Sparkles className="w-5 h-5 text-[#F5E900] shrink-0" />
           <p className="text-xs sm:text-sm text-[#CCCCCC]">
-            <span className="text-white font-bold">Deployment Status: </span>
+            <span className="text-white font-bold">Hosting & Availability: </span>
             {project.hostingStatusNote}
           </p>
         </div>
 
         {/* Grid Content */}
-        <div className="space-y-8 text-left">
+        <div className="space-y-6 text-left">
           {/* Problem Statement */}
           <div className="p-6 rounded-2xl bg-[#181818] border border-[#262626]">
             <div className="flex items-center gap-2 mb-3 text-[#F5E900]">
@@ -118,7 +161,7 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
             </p>
           </div>
 
-          {/* Target Users (if available) */}
+          {/* Target Users */}
           {project.caseStudy.targetUsers && (
             <div className="p-6 rounded-2xl bg-[#181818] border border-[#262626]">
               <div className="flex items-center gap-2 mb-3 text-[#F5E900]">
@@ -150,7 +193,9 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
           <div className="p-6 rounded-2xl bg-[#181818] border border-[#262626]">
             <h3 className="text-base sm:text-lg font-black uppercase text-white mb-4 flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-[#F5E900]" />
-              Verified Implemented Features
+              {isInProgress
+                ? "Modules Under Active Implementation (In Repository)"
+                : "Implemented Features"}
             </h3>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {project.caseStudy.implementedFeatures.map((feat, idx) => (
@@ -165,6 +210,28 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
             </ul>
           </div>
 
+          {/* Planned Features (For In-Progress projects like Classory) */}
+          {project.caseStudy.plannedFeatures &&
+            project.caseStudy.plannedFeatures.length > 0 && (
+              <div className="p-6 rounded-2xl bg-[#161616] border border-dashed border-amber-400/40">
+                <h3 className="text-base sm:text-lg font-black uppercase text-amber-300 mb-4 flex items-center gap-2">
+                  <Clock className="w-4 h-4 text-amber-300" />
+                  Planned & Upcoming Roadmap (Not Yet Complete)
+                </h3>
+                <ul className="space-y-2.5">
+                  {project.caseStudy.plannedFeatures.map((plan, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-2.5 text-xs sm:text-sm text-[#C0C0C0]"
+                    >
+                      <span className="w-1.5 h-1.5 rounded-full bg-amber-300 shrink-0 mt-2" />
+                      <span>{plan}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
           {/* Challenges & Lessons */}
           <div className="p-6 rounded-2xl bg-[#181818] border border-[#262626]">
             <h3 className="text-base sm:text-lg font-black uppercase text-white mb-2">
@@ -178,7 +245,7 @@ export const ProjectCaseStudy: React.FC<ProjectCaseStudyProps> = ({
           {/* Future Plans */}
           <div className="p-6 rounded-2xl bg-[#181818] border border-[#262626]">
             <h3 className="text-base sm:text-lg font-black uppercase text-white mb-2">
-              Potential Future Iterations
+              Next Steps & Improvements
             </h3>
             <p className="text-sm sm:text-base text-[#C0C0C0] leading-relaxed">
               {project.caseStudy.futureImprovements}

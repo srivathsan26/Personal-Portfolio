@@ -1,6 +1,6 @@
 # Srivathsan V — Developer Portfolio
 
-A personal portfolio presenting my background, technical skills, selected software projects and ways to connect.
+A personal portfolio presenting my background, education, experience, technical toolkit, and software projects.
 
 ## Built with
 
@@ -12,17 +12,24 @@ A personal portfolio presenting my background, technical skills, selected softwa
 
 ## Featured projects
 
-### PCBMS / GraminConnect
-A community banking management system built with React, Django and MySQL. It covers customer and account management, transaction workflows, loan-related workflows and role-based staff access.
+### 1. DOSTATOK — Personal Finance Management System (Completed)
+**Role: Sole Developer | Independently Designed and Developed**  
+An independently designed and developed full-stack application featuring a React + Vite frontend (deployed on Vercel), Java backend services and HttpServer layer (deployed on Render), JDBC repository layer, and SQLite database. Includes PBKDF2 password hashing, HTTP-only session management, record ownership checks, and modules for income, expenses, accounts, investments, assets, loans, and financial goals.
 
-- Live application: https://pcbmsgraminconnect.vercel.app/
+- Live demo: https://dostatok.vercel.app/
+- Repository: https://github.com/srivathsan26/DOSTATOK
+
+### 2. PCBMS — Personalized Community Banking Management System (Completed · O Grade)
+An individual diploma final-year full-stack project built with React, Python, Django, MySQL, and REST APIs. Covers customer accounts, transactions, loans, credit card workflows, and role-based access (Field Officer, Customer Service Executive, Loan Officer, and Branch Manager).
+
+- Live demo: https://pcbmsgraminconnect.vercel.app/
 - Repository: https://github.com/srivathsan26/personalized-community-banking-management-system
 
-### DOSTATOK
-A personal finance management application with a React frontend and Java backend. The backend uses JDBC and SQLite, with registration, session authentication and server-side record ownership checks.
+### 3. Classory — AI-Powered Education Platform (Work in Progress)
+An active personal project exploring an education platform combining learning management workflows with AI-powered capabilities and cloud deployment architecture.
 
-- Repository: https://github.com/srivathsan26/DOSTATOK
-- Status: Local application; no public hosted demo is provided.
+- Repository: https://github.com/srivathsan26/Classory
+- Status: Work in Progress — active personal build, not yet production-ready.
 
 ## Run locally
 
@@ -35,8 +42,6 @@ npm install
 npm run dev
 ```
 
-Vite prints the local development URL in the terminal.
-
 ## Available scripts
 
 | Command | Purpose |
@@ -45,17 +50,14 @@ Vite prints the local development URL in the terminal.
 | `npm run build` | Create a production build in `dist/` |
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run the TypeScript no-emit check |
+| `npx tsx --test src/utils/*.test.ts` | Run unit tests for utility logic |
 
 ## Project structure
 
-- `src/data/` — structured portfolio content, including projects and skills
-- `src/utils/` — utility logic, including interactive terminal commands
+- `src/data/` — structured portfolio data (`profile.ts`, `projects.ts`, `skills.ts`, `education.ts`, `experience.ts`)
+- `src/utils/` — utility logic (`terminal.ts`, `filter.ts`) and unit tests
 - `src/components/` — reusable interface components
-- `public/` — static assets
-
-## Notes
-
-Project descriptions are intended to distinguish implemented functionality from future improvements. DOSTATOK is described as a local project rather than a live production service. Please verify all external links and personal details before publishing portfolio updates.
+- `public/` — static assets including `resume.pdf` and portrait imagery
 
 ## License
 

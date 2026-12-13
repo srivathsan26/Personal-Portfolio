@@ -2,8 +2,8 @@ export interface ProfileData {
   name: string;
   headline: string;
   summary: string;
-  interests: string[];
   goal: string;
+  interests: string[];
   github: string;
   linkedin: string;
   email: string;
@@ -15,23 +15,24 @@ export interface ProfileData {
 
 export const PROFILE: ProfileData = {
   name: "Srivathsan V",
-  headline: "Computer Science and Engineering Student | Aspiring Full-Stack Developer",
+  headline: "Full-Stack Developer | Computer Science Engineering Student",
   summary:
-    "Computer Engineering student actively learning and practising full-stack development. Passionate about building functional web applications, understanding core systems, and learning through hands-on project experience.",
+    "Computer Science Engineering student with practical experience building full-stack applications using React, Java, Python, Django, MySQL and SQLite. Experienced in frontend development, backend API implementation, database integration, authentication and role-based access control.",
+  goal:
+    "Interested in building scalable software products and developing expertise in cloud technologies.",
   interests: [
-    "Web Development",
-    "Database-Driven Applications",
+    "Full-Stack Development",
     "Software Engineering",
-    "AI & Cloud Computing",
+    "Database-Driven Applications",
+    "AI and Cloud Computing",
     "Photography",
   ],
-  goal: "Pursue full-stack development and software engineering opportunities, contribute to useful software projects, and continue improving through practical experience.",
   github: "https://github.com/srivathsan26",
   linkedin: "https://www.linkedin.com/in/srivathsan26",
   email: "srivathsan026@gmail.com",
   location: "Greater Chennai Area, Tamil Nadu, India",
   portraitPath: "/assets/aistudio/Neon_Yellow_Portrait_Glow_593b50e1.png",
-  resumePath: "/assets/aistudio/Profile_7e7185ea.pdf",
+  resumePath: "/resume.pdf",
   approaches: [
     {
       step: 1,

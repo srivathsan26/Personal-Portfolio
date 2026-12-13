@@ -28,7 +28,7 @@ export function executeTerminalCommand(input: string): CommandResult {
           "AVAILABLE COMMANDS:",
           "  help        - List all supported interactive commands",
           "  about       - Brief background and learning journey",
-          "  projects    - Overview of featured full-stack projects",
+          "  projects    - Overview of featured projects (PCBMS, DOSTATOK, Classory)",
           "  skills      - Technical stack and core tools",
           "  experience  - Club involvement & internship history",
           "  contact     - Direct contact channels & links",
@@ -42,7 +42,7 @@ export function executeTerminalCommand(input: string): CommandResult {
       return {
         output: [
           "Srivathsan V",
-          "Role: Computer Science and Engineering Student | Aspiring Full-Stack Developer",
+          "Role: Full-Stack Developer | Computer Science Engineering Student",
           "Location: Greater Chennai Area, Tamil Nadu, India",
         ],
       };
@@ -50,24 +50,31 @@ export function executeTerminalCommand(input: string): CommandResult {
     case "about":
       return {
         output: [
-          "Srivathsan V is a Computer Science & Engineering student at Rajalakshmi Engineering College (previously Diploma at Meenakshi Krishnan Polytechnic).",
-          "Actively building practical web applications, mastering database systems, and developing full-stack problem-solving abilities.",
+          "Srivathsan V is a Computer Science & Engineering student at Rajalakshmi Engineering College, Chennai (2026–2029, Lateral entry).",
+          "Completed Diploma in Computer Engineering at Meenakshi Krishnan Polytechnic College (2023–2026, CGPA: 9.24/10, First Class with Distinction).",
+          "Experienced in React, Java, Python, Django, MySQL, SQLite, authentication, and role-based access control.",
         ],
       };
 
     case "projects":
       return {
         output: [
-          "FEATURED PROJECTS (2):",
-          "1. PCBMS / GraminConnect",
-          "   - Personalized Community Banking Management System",
-          "   - Stack: React, Django, MySQL, REST APIs, Vercel",
-          "   - Live: https://pcbmsgraminconnect.vercel.app/",
-          "",
-          "2. DOSTATOK — Personal Finance Management System",
-          "   - Finance records, authentication and database-backed workflows",
+          "PROJECTS (3):",
+          "1. DOSTATOK — Personal Finance Management System [Completed]",
+          "   - Sole Developer | Independently Designed and Developed (Vercel + Render)",
           "   - Stack: Java, React, SQLite, JDBC, Vite",
+          "   - Live: https://dostatok.vercel.app/",
           "   - GitHub: https://github.com/srivathsan26/DOSTATOK",
+          "",
+          "2. PCBMS — Personalized Community Banking Management System [Completed · O Grade]",
+          "   - Individual diploma final-year project | Stack: React, Python, Django, MySQL, REST APIs",
+          "   - Live: https://pcbmsgraminconnect.vercel.app/",
+          "   - GitHub: https://github.com/srivathsan26/personalized-community-banking-management-system",
+          "",
+          "3. Classory — AI-Powered Education Platform [Work in Progress]",
+          "   - Personal project exploring LMS workflows + AI-powered capabilities",
+          "   - Stack: React, JavaScript, TypeScript, Vite, Cloud Technologies, AI Integration",
+          "   - GitHub: https://github.com/srivathsan26/Classory",
         ],
       };
 
@@ -75,22 +82,22 @@ export function executeTerminalCommand(input: string): CommandResult {
       return {
         output: [
           "CORE TOOLKIT:",
-          "  Frontend : React, JavaScript, HTML, CSS",
-          "  Backend  : Django, Python, Java",
-          "  Databases: MySQL, SQLite, SQL, Relational Schema Design",
-          "  Tools    : Git, GitHub, VS Code, XAMPP, Vercel, Netlify",
-          "  Interests: AI & Machine Learning, Cloud Computing, DevOps",
+          "  Frontend         : HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS",
+          "  Backend          : Python, Django, Java, REST APIs, C, PHP, Node.js",
+          "  Databases        : MySQL, SQLite, JDBC, SQL, Database Design",
+          "  Tools & Platforms: Git, GitHub, VS Code, Vercel, Render, Netlify, XAMPP",
+          "  Interests        : Artificial Intelligence, Cloud Computing, Software Engineering, Data Science, DevOps, Cybersecurity",
         ],
       };
 
     case "experience":
       return {
         output: [
-          "EXPERIENCE & INVOLVEMENT:",
-          "• Young Indians (Yi) Chennai — MIS, YUVA REC (Oct 2026 – Present)",
-          "  Information systems, participant registrations, digital operations.",
-          "• Femtosoft Technologies — Digital Marketing Intern (May 2025)",
-          "  SEO, market research, content distribution, lead generation.",
+          "EXPERIENCE & ACTIVITIES:",
+          "• Young Indians (Yi) — Yi YUVA Club, REC | Board Member, MIS (AY 2026–27 · Oct 2026 – Present)",
+          "  Digital systems, website management, registration workflows, and participant information management.",
+          "• Femtosoft Technologies — Digital Marketing Intern (May 2025, Pallavaram, Chennai)",
+          "  SEO, SEM, social media marketing, content marketing, market research, and lead generation.",
         ],
       };
 
